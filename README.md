@@ -1,4 +1,4 @@
-![Capa do Projeto](documentacao/capa-projeto.png)
+![Capa do Projeto](sql/Gest%C3%A3o%20Log%C3%ADstica%20e%20Controle%20de%20Estoque.png)
 
 # Gestão Logística e Controle de Estoque
 
@@ -23,25 +23,21 @@ Este projeto tem como objetivo desenvolver um banco de dados relacional voltado 
 - SQL
 - GitHub
 
-## Etapas desenvolvidas
+## Etapas do projeto
 
 1. Mapeamento do esquema ER para o modelo relacional.
 2. Criação das tabelas e relacionamentos.
-3. Persistência de dados para testes.
+3. Inserção de dados fictícios para testes.
 4. Desenvolvimento de consultas SQL utilizando `SELECT`, `WHERE`, `ORDER BY`, `HAVING` e `JOIN`.
 
-## Estrutura do projeto
+## Estrutura atual do repositório
 
 ```text
 projeto-gestao-logistica-sql/
 │
 ├── sql/
 │   ├── 01_criacao_banco.sql
-│   ├── 02_insercao_dados.sql
-│   └── 03_consultas.sql
-│
-├── documentacao/
-│   └── capa-projeto.png
+│   └── Gestão Logística e Controle de Estoque.png
 │
 └── README.md
 ```
@@ -50,4 +46,4 @@ projeto-gestao-logistica-sql/
 
 **Mattos Henrique Soares Feitosa**
 
-Projeto desenvolvido com foco no aprendizado e na aplicação prática de modelagem de dados, banco de dados relacionais e consultas SQL.
+Projeto desenvolvido com foco no aprendizado e na aplicação prática de modelagem de dados, banco de dados relacionais e SQL.
